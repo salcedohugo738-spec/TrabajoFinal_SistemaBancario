@@ -1,0 +1,1962 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3"/>
+    <Property name="title" type="java.lang.String" value="Sistema Bancario - Estructuras de Datos"/>
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1"/>
+    <SyntheticProperty name="generateCenter" type="boolean" value="false"/>
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="3"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="PanelTitulo" alignment="0" max="32767" attributes="0"/>
+        <Component id="tabbedPane" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <Component id="PanelTitulo" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="tabbedPane" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Container class="javax.swing.JPanel" name="PanelTitulo">
+      <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace min="-2" pref="40" max="-2" attributes="0"/>
+        <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="32767" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace min="-2" pref="22" max="-2" attributes="0"/>
+        <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+        <EmptySpace min="-2" pref="22" max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JLabel" name="jLabel1">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="sansserif" size="24" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Sistema Bancario - Estructuras de Datos"/>
+      </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Container class="javax.swing.JTabbedPane" name="tabbedPane">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout"/>
+      <SubComponents>
+        <Container class="javax.swing.JPanel" name="PanelEmpleados">
+          <Constraints>
+            <TabbedPaneConstraints tabTitle="Empleados"/>
+          </Constraints>
+          <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="PanelEmpForm" alignment="0" max="32767" attributes="0"/>
+        <Component id="PanelEmpBotones" alignment="0" max="32767" attributes="0"/>
+        <Component id="PanelEmpVisor" alignment="0" max="32767" attributes="0"/>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <Component id="PanelEmpForm" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="PanelEmpBotones" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="PanelEmpVisor" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Container class="javax.swing.JPanel" name="PanelEmpForm">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Registro de Empleados - Lista Circular Ordenada por RFC"/>
+          </Border>
+        </Property>
+      </Properties>
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace min="-2" pref="21" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="lbl_EmpRfc" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpNombre" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpApellidos" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpTelefono" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpCorreo" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpPuesto" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpSalario" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpSucursal" alignment="0" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="18" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="txt_EmpRfc" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_EmpNombre" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_EmpApellidos" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_EmpTelefono" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_EmpCorreo" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_EmpPuesto" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_EmpSalario" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_EmpSucursal" alignment="0" pref="150" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace min="-2" pref="25" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_EmpRfc" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpRfc" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_EmpNombre" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpNombre" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_EmpApellidos" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpApellidos" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_EmpTelefono" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpTelefono" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_EmpCorreo" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpCorreo" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_EmpPuesto" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpPuesto" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_EmpSalario" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpSalario" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_EmpSucursal" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_EmpSucursal" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JLabel" name="lbl_EmpRfc">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="RFC (clave):"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_EmpRfc">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_EmpNombre">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Nombre:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_EmpNombre">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_EmpApellidos">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Apellidos:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_EmpApellidos">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_EmpTelefono">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Telefono:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_EmpTelefono">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_EmpCorreo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Correo:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_EmpCorreo">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_EmpPuesto">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Puesto:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_EmpPuesto">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_EmpSalario">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Salario:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_EmpSalario">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_EmpSucursal">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Sucursal:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_EmpSucursal">
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="PanelEmpBotones">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Operaciones"/>
+          </Border>
+        </Property>
+      </Properties>
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="btn_EmpInsertar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_EmpBuscar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_EmpModificar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_EmpEliminar" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="btn_EmpRecorrer" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_EmpAnterior" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_EmpSiguiente" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_EmpInsertar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_EmpRecorrer" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_EmpBuscar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_EmpAnterior" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_EmpModificar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_EmpSiguiente" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_EmpEliminar" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JButton" name="btn_EmpInsertar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Insertar"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_EmpInsertarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_EmpBuscar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Buscar"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_EmpBuscarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_EmpModificar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Modificar"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_EmpModificarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_EmpEliminar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Eliminar"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_EmpEliminarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_EmpRecorrer">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Recorrer"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_EmpRecorrerActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_EmpAnterior">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Anterior"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_EmpAnteriorActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_EmpSiguiente">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Siguiente"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_EmpSiguienteActionPerformed"/>
+      </Events>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="PanelEmpVisor">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Lista circular de empleados (en tiempo real)"/>
+          </Border>
+        </Property>
+      </Properties>
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneEmp" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneEmp" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Container class="javax.swing.JScrollPane" name="jScrollPaneEmp">
+                  <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+                  <SubComponents>
+                    <Component class="javax.swing.JTextArea" name="txt_Empleados">
+      <Properties>
+        <Property name="editable" type="boolean" value="false"/>
+        <Property name="columns" type="int" value="20"/>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Monospaced" size="12" style="0"/>
+        </Property>
+        <Property name="rows" type="int" value="10"/>
+      </Properties>
+                    </Component>
+                  </SubComponents>
+                </Container>
+              </SubComponents>
+            </Container>
+          </SubComponents>
+        </Container>
+        <Container class="javax.swing.JPanel" name="PanelClientes">
+          <Constraints>
+            <TabbedPaneConstraints tabTitle="Clientes"/>
+          </Constraints>
+          <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="PanelCliForm" alignment="0" max="32767" attributes="0"/>
+        <Component id="PanelCliBotones" alignment="0" max="32767" attributes="0"/>
+        <Component id="PanelCliVisor" alignment="0" max="32767" attributes="0"/>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <Component id="PanelCliForm" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="PanelCliBotones" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="PanelCliVisor" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Container class="javax.swing.JPanel" name="PanelCliForm">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Registro de Clientes - Lista Circular Ordenada por CURP"/>
+          </Border>
+        </Property>
+      </Properties>
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace min="-2" pref="21" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="lbl_CliCurp" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CliNombre" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CliApellidos" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CliTelefono" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CliCorreo" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CliTipo" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CliFecha" alignment="0" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="18" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="txt_CliCurp" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_CliNombre" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_CliApellidos" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_CliTelefono" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_CliCorreo" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="cbo_CliTipo" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_CliFecha" alignment="0" pref="150" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace min="-2" pref="25" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_CliCurp" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CliCurp" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_CliNombre" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CliNombre" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_CliApellidos" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CliApellidos" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_CliTelefono" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CliTelefono" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_CliCorreo" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CliCorreo" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="cbo_CliTipo" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CliTipo" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_CliFecha" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CliFecha" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JLabel" name="lbl_CliCurp">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="CURP (clave):"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_CliCurp">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_CliNombre">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Nombre:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_CliNombre">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_CliApellidos">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Apellidos:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_CliApellidos">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_CliTelefono">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Telefono:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_CliTelefono">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_CliCorreo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Correo:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_CliCorreo">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_CliTipo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Tipo de cliente:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JComboBox" name="cbo_CliTipo">
+      <Properties>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="3">
+                <StringItem index="0" value="Adulto Mayor / Discapacidad"/>
+                <StringItem index="1" value="Preferente"/>
+                <StringItem index="2" value="General"/>
+              </StringArray>
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+      </AuxValues>
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_CliFecha">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Fecha de registro (aaaa-mm-dd):"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_CliFecha">
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="PanelCliBotones">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Operaciones"/>
+          </Border>
+        </Property>
+      </Properties>
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="btn_CliInsertar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_CliBuscar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_CliModificar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_CliEliminar" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="btn_CliRecorrer" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_CliAnterior" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_CliSiguiente" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_CliInsertar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_CliRecorrer" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_CliBuscar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_CliAnterior" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_CliModificar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_CliSiguiente" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_CliEliminar" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JButton" name="btn_CliInsertar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Insertar"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CliInsertarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CliBuscar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Buscar"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CliBuscarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CliModificar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Modificar"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CliModificarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CliEliminar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Eliminar"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CliEliminarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CliRecorrer">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Recorrer"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CliRecorrerActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CliAnterior">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Anterior"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CliAnteriorActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CliSiguiente">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Siguiente"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CliSiguienteActionPerformed"/>
+      </Events>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="PanelCliVisor">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Lista circular de clientes (en tiempo real)"/>
+          </Border>
+        </Property>
+      </Properties>
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneCli" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneCli" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Container class="javax.swing.JScrollPane" name="jScrollPaneCli">
+                  <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+                  <SubComponents>
+                    <Component class="javax.swing.JTextArea" name="txt_Clientes">
+      <Properties>
+        <Property name="editable" type="boolean" value="false"/>
+        <Property name="columns" type="int" value="20"/>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Monospaced" size="12" style="0"/>
+        </Property>
+        <Property name="rows" type="int" value="10"/>
+      </Properties>
+                    </Component>
+                  </SubComponents>
+                </Container>
+              </SubComponents>
+            </Container>
+          </SubComponents>
+        </Container>
+        <Container class="javax.swing.JPanel" name="PanelCuentas">
+          <Constraints>
+            <TabbedPaneConstraints tabTitle="Cuentas y Arbol"/>
+          </Constraints>
+          <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="PanelCtaForm" alignment="0" max="32767" attributes="0"/>
+        <Component id="PanelCtaBotones" alignment="0" max="32767" attributes="0"/>
+        <Component id="PanelCtaCentro" alignment="0" max="32767" attributes="0"/>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <Component id="PanelCtaForm" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="PanelCtaBotones" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="PanelCtaCentro" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Container class="javax.swing.JPanel" name="PanelCtaForm">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Cuentas Bancarias - Lista Circular Ordenada por Numero de Cuenta"/>
+          </Border>
+        </Property>
+      </Properties>
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace min="-2" pref="21" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="lbl_CtaCurp" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CtaNumero" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CtaEstado" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CtaSaldo" alignment="0" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="18" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="txt_CtaCurp" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_CtaNumero" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="cbo_CtaEstado" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_CtaSaldo" alignment="0" pref="150" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace min="-2" pref="25" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_CtaCurp" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CtaCurp" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_CtaNumero" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CtaNumero" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="cbo_CtaEstado" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CtaEstado" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_CtaSaldo" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_CtaSaldo" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JLabel" name="lbl_CtaCurp">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="CURP del cliente:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_CtaCurp">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_CtaNumero">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Numero de cuenta (10 digitos):"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_CtaNumero">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_CtaEstado">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Estado:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JComboBox" name="cbo_CtaEstado">
+      <Properties>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="2">
+                <StringItem index="0" value="Activa"/>
+                <StringItem index="1" value="Inactiva"/>
+              </StringArray>
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+      </AuxValues>
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_CtaSaldo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Saldo inicial / saldo:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_CtaSaldo">
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="PanelCtaBotones">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Operaciones"/>
+          </Border>
+        </Property>
+      </Properties>
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="btn_CtaGenerar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_CtaCrear" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_CtaBuscar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_CtaModificar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_CtaEliminar" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="btn_CtaRecorrer" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_CtaAnterior" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_CtaSiguiente" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_CtaVerArbol" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_CtaGenerar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_CtaRecorrer" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_CtaCrear" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_CtaAnterior" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_CtaBuscar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_CtaSiguiente" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_CtaModificar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_CtaVerArbol" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_CtaEliminar" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JButton" name="btn_CtaGenerar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Generar Numero"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CtaGenerarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CtaCrear">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Crear Cuenta"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CtaCrearActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CtaBuscar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Buscar"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CtaBuscarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CtaModificar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Modificar Estado"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CtaModificarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CtaEliminar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Eliminar"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CtaEliminarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CtaRecorrer">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Recorrer"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CtaRecorrerActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CtaAnterior">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Anterior"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CtaAnteriorActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CtaSiguiente">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Siguiente"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CtaSiguienteActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_CtaVerArbol">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Ver Arbol del Cliente"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_CtaVerArbolActionPerformed"/>
+      </Events>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="PanelCtaCentro">
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <Component id="PanelCtaVisor" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="PanelCtaArbol" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <Component id="PanelCtaVisor" alignment="0" max="32767" attributes="0"/>
+        <Component id="PanelCtaArbol" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Container class="javax.swing.JPanel" name="PanelCtaVisor">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Lista circular de cuentas (en tiempo real)"/>
+          </Border>
+        </Property>
+      </Properties>
+                  <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneCta" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneCta" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+                  </Layout>
+                  <SubComponents>
+                    <Container class="javax.swing.JScrollPane" name="jScrollPaneCta">
+                      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+                      <SubComponents>
+                        <Component class="javax.swing.JTextArea" name="txt_Cuentas">
+      <Properties>
+        <Property name="editable" type="boolean" value="false"/>
+        <Property name="columns" type="int" value="20"/>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Monospaced" size="12" style="0"/>
+        </Property>
+        <Property name="rows" type="int" value="10"/>
+      </Properties>
+                        </Component>
+                      </SubComponents>
+                    </Container>
+                  </SubComponents>
+                </Container>
+                <Container class="javax.swing.JPanel" name="PanelCtaArbol">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Arbol de Cuentas del Cliente (BST)"/>
+          </Border>
+        </Property>
+      </Properties>
+                  <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="jScrollPaneArbol" max="32767" attributes="0"/>
+        <Group type="102" alignment="0" attributes="0">
+        <Component id="btn_ArbolInorden" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="btn_ArbolPreorden" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="btn_ArbolPostorden" max="32767" attributes="0"/>
+        </Group>
+        <Component id="jScrollPaneArbolTxt" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneArbol" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_ArbolInorden" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_ArbolPreorden" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_ArbolPostorden" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneArbolTxt" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+                  </Layout>
+                  <SubComponents>
+                    <Container class="javax.swing.JScrollPane" name="jScrollPaneArbol">
+                      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+                      <SubComponents>
+                        <Container class="javax.swing.JPanel" name="panelArbol">
+                          <AuxValues>
+                            <AuxValue name="JavaCodeGenerator_CreateCodeCustom" type="java.lang.String" value="new PanelArbol()"/>
+                          </AuxValues>
+                          <Layout>
+                            <DimensionLayout dim="0">
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                <EmptySpace min="0" pref="520" max="32767" attributes="0"/>
+                              </Group>
+                            </DimensionLayout>
+                            <DimensionLayout dim="1">
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                <EmptySpace min="0" pref="330" max="32767" attributes="0"/>
+                              </Group>
+                            </DimensionLayout>
+                          </Layout>
+                        </Container>
+                      </SubComponents>
+                    </Container>
+                    <Component class="javax.swing.JButton" name="btn_ArbolInorden">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Inorden"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_ArbolInordenActionPerformed"/>
+      </Events>
+                    </Component>
+                    <Component class="javax.swing.JButton" name="btn_ArbolPreorden">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Preorden"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_ArbolPreordenActionPerformed"/>
+      </Events>
+                    </Component>
+                    <Component class="javax.swing.JButton" name="btn_ArbolPostorden">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Postorden"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_ArbolPostordenActionPerformed"/>
+      </Events>
+                    </Component>
+                    <Container class="javax.swing.JScrollPane" name="jScrollPaneArbolTxt">
+                      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+                      <SubComponents>
+                        <Component class="javax.swing.JTextArea" name="txt_Arbol">
+      <Properties>
+        <Property name="editable" type="boolean" value="false"/>
+        <Property name="columns" type="int" value="20"/>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Monospaced" size="12" style="0"/>
+        </Property>
+        <Property name="rows" type="int" value="10"/>
+      </Properties>
+                        </Component>
+                      </SubComponents>
+                    </Container>
+                  </SubComponents>
+                </Container>
+              </SubComponents>
+            </Container>
+          </SubComponents>
+        </Container>
+        <Container class="javax.swing.JPanel" name="PanelVentanilla">
+          <Constraints>
+            <TabbedPaneConstraints tabTitle="Ventanilla"/>
+          </Constraints>
+          <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="PanelVenForm" alignment="0" max="32767" attributes="0"/>
+        <Component id="PanelVenBotones" alignment="0" max="32767" attributes="0"/>
+        <Component id="PanelVenVisor" alignment="0" max="32767" attributes="0"/>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <Component id="PanelVenForm" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="PanelVenBotones" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="PanelVenVisor" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Container class="javax.swing.JPanel" name="PanelVenForm">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Atencion en Ventanilla - Fila Dinamica de Prioridad"/>
+          </Border>
+        </Property>
+      </Properties>
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace min="-2" pref="21" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="lbl_VenCurp" alignment="0" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="18" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="txt_VenCurp" alignment="0" pref="150" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace min="-2" pref="25" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_VenCurp" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_VenCurp" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JLabel" name="lbl_VenCurp">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="CURP del cliente:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_VenCurp">
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="PanelVenBotones">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Operaciones"/>
+          </Border>
+        </Property>
+      </Properties>
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="btn_VenAsignar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_VenAtender" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="btn_VenSiguiente" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_VenContar" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_VenAsignar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_VenSiguiente" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_VenAtender" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_VenContar" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JButton" name="btn_VenAsignar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Asignar Turno"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_VenAsignarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_VenAtender">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Atender"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_VenAtenderActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_VenSiguiente">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Ver Siguiente"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_VenSiguienteActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_VenContar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Contar Turnos"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_VenContarActionPerformed"/>
+      </Events>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="PanelVenVisor">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Fila de prioridad (en tiempo real)"/>
+          </Border>
+        </Property>
+      </Properties>
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="lbl_VenSiguiente" max="32767" attributes="0"/>
+        <Component id="jScrollPaneVen" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="lbl_VenSiguiente" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneVen" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JLabel" name="lbl_VenSiguiente">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Siguiente: (fila vacia)"/>
+      </Properties>
+                </Component>
+                <Container class="javax.swing.JScrollPane" name="jScrollPaneVen">
+                  <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+                  <SubComponents>
+                    <Component class="javax.swing.JTextArea" name="txt_Ventanilla">
+      <Properties>
+        <Property name="editable" type="boolean" value="false"/>
+        <Property name="columns" type="int" value="20"/>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Monospaced" size="12" style="0"/>
+        </Property>
+        <Property name="rows" type="int" value="10"/>
+      </Properties>
+                    </Component>
+                  </SubComponents>
+                </Container>
+              </SubComponents>
+            </Container>
+          </SubComponents>
+        </Container>
+        <Container class="javax.swing.JPanel" name="PanelMovimientos">
+          <Constraints>
+            <TabbedPaneConstraints tabTitle="Movimientos y Grafo"/>
+          </Constraints>
+          <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="PanelMovForm" alignment="0" max="32767" attributes="0"/>
+        <Component id="PanelMovBotones" alignment="0" max="32767" attributes="0"/>
+        <Component id="PanelMovCentro" alignment="0" max="32767" attributes="0"/>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <Component id="PanelMovForm" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="PanelMovBotones" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="PanelMovCentro" min="-2" max="-2" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Container class="javax.swing.JPanel" name="PanelMovForm">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Movimientos Bancarios - Lista Circular Ordenada por Fecha"/>
+          </Border>
+        </Property>
+      </Properties>
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace min="-2" pref="21" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="lbl_MovTipo" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_MovOrigen" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_MovDestino" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_MovMonto" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_MovId" alignment="0" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_MovInicio" alignment="0" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="18" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="cbo_MovTipo" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_MovOrigen" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_MovDestino" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_MovMonto" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_MovId" alignment="0" pref="150" max="32767" attributes="0"/>
+        <Component id="txt_GrafoInicio" alignment="0" pref="150" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace min="-2" pref="25" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="cbo_MovTipo" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_MovTipo" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_MovOrigen" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_MovOrigen" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_MovDestino" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_MovDestino" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_MovMonto" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_MovMonto" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_MovId" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_MovId" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="txt_GrafoInicio" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="lbl_MovInicio" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+        <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JLabel" name="lbl_MovTipo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Tipo de movimiento:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JComboBox" name="cbo_MovTipo">
+      <Properties>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="4">
+                <StringItem index="0" value="Deposito"/>
+                <StringItem index="1" value="Retiro"/>
+                <StringItem index="2" value="Consulta"/>
+                <StringItem index="3" value="Transferencia"/>
+              </StringArray>
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+      </AuxValues>
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_MovOrigen">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Cuenta origen:"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_MovOrigen">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_MovDestino">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Cuenta destino (solo transferencias):"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_MovDestino">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_MovMonto">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Monto (0 en consultas):"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_MovMonto">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_MovId">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="ID de movimiento (buscar / eliminar):"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_MovId">
+                </Component>
+                <Component class="javax.swing.JLabel" name="lbl_MovInicio">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Cuenta inicio (BFS / DFS):"/>
+      </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txt_GrafoInicio">
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="PanelMovBotones">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Operaciones"/>
+          </Border>
+        </Property>
+      </Properties>
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="btn_MovRegistrar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_MovBuscar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_MovFiltrar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_MovEliminar" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_MovRecorrer" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_MovAnterior" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="btn_MovSiguiente" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_MovRevertir" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_MovVerPila" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_MovBFS" alignment="0" max="32767" attributes="0"/>
+        <Component id="btn_MovDFS" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_MovRegistrar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_MovSiguiente" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_MovBuscar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_MovRevertir" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_MovFiltrar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_MovVerPila" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_MovEliminar" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_MovBFS" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_MovRecorrer" alignment="3" min="-2" max="-2" attributes="0"/>
+        <Component id="btn_MovDFS" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="3" attributes="0">
+        <Component id="btn_MovAnterior" alignment="3" min="-2" max="-2" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JButton" name="btn_MovRegistrar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Registrar"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_MovRegistrarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_MovBuscar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Buscar por ID"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_MovBuscarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_MovFiltrar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Filtrar por Cuenta"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_MovFiltrarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_MovEliminar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Eliminar"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_MovEliminarActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_MovRecorrer">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Recorrer"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_MovRecorrerActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_MovAnterior">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Anterior"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_MovAnteriorActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_MovSiguiente">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Siguiente"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_MovSiguienteActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_MovRevertir">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Revertir Ultimo"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_MovRevertirActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_MovVerPila">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Ver Pila"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_MovVerPilaActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_MovBFS">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="BFS"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_MovBFSActionPerformed"/>
+      </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btn_MovDFS">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="DFS"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_MovDFSActionPerformed"/>
+      </Events>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="PanelMovCentro">
+              <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="PanelMovVisor" max="32767" attributes="0"/>
+        <Component id="PanelMovPila" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="PanelMovGrafo" max="32767" attributes="0"/>
+        <Component id="PanelMovGrafoTxt" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="PanelMovVisor" alignment="0" max="32767" attributes="0"/>
+        <Component id="PanelMovGrafo" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Component id="PanelMovPila" alignment="0" max="32767" attributes="0"/>
+        <Component id="PanelMovGrafoTxt" alignment="0" max="32767" attributes="0"/>
+        </Group>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Container class="javax.swing.JPanel" name="PanelMovVisor">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Lista circular de movimientos por fecha"/>
+          </Border>
+        </Property>
+      </Properties>
+                  <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneMov" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneMov" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+                  </Layout>
+                  <SubComponents>
+                    <Container class="javax.swing.JScrollPane" name="jScrollPaneMov">
+                      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+                      <SubComponents>
+                        <Component class="javax.swing.JTextArea" name="txt_Movimientos">
+      <Properties>
+        <Property name="editable" type="boolean" value="false"/>
+        <Property name="columns" type="int" value="20"/>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Monospaced" size="12" style="0"/>
+        </Property>
+        <Property name="rows" type="int" value="10"/>
+      </Properties>
+                        </Component>
+                      </SubComponents>
+                    </Container>
+                  </SubComponents>
+                </Container>
+                <Container class="javax.swing.JPanel" name="PanelMovPila">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Pila de Desercion - ultimos 10 movimientos"/>
+          </Border>
+        </Property>
+      </Properties>
+                  <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPanePila" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPanePila" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+                  </Layout>
+                  <SubComponents>
+                    <Container class="javax.swing.JScrollPane" name="jScrollPanePila">
+                      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+                      <SubComponents>
+                        <Component class="javax.swing.JTextArea" name="txt_Pila">
+      <Properties>
+        <Property name="editable" type="boolean" value="false"/>
+        <Property name="columns" type="int" value="20"/>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Monospaced" size="12" style="0"/>
+        </Property>
+        <Property name="rows" type="int" value="10"/>
+      </Properties>
+                        </Component>
+                      </SubComponents>
+                    </Container>
+                  </SubComponents>
+                </Container>
+                <Container class="javax.swing.JPanel" name="PanelMovGrafo">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Grafo de Transacciones (dirigido y ponderado)"/>
+          </Border>
+        </Property>
+      </Properties>
+                  <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneGrafo" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneGrafo" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+                  </Layout>
+                  <SubComponents>
+                    <Container class="javax.swing.JScrollPane" name="jScrollPaneGrafo">
+                      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+                      <SubComponents>
+                        <Container class="javax.swing.JPanel" name="panelGrafo">
+                          <AuxValues>
+                            <AuxValue name="JavaCodeGenerator_CreateCodeCustom" type="java.lang.String" value="new PanelGrafo()"/>
+                          </AuxValues>
+                          <Layout>
+                            <DimensionLayout dim="0">
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                <EmptySpace min="0" pref="520" max="32767" attributes="0"/>
+                              </Group>
+                            </DimensionLayout>
+                            <DimensionLayout dim="1">
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                <EmptySpace min="0" pref="330" max="32767" attributes="0"/>
+                              </Group>
+                            </DimensionLayout>
+                          </Layout>
+                        </Container>
+                      </SubComponents>
+                    </Container>
+                  </SubComponents>
+                </Container>
+                <Container class="javax.swing.JPanel" name="PanelMovGrafoTxt">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Lista de adyacencia / recorridos del grafo"/>
+          </Border>
+        </Property>
+      </Properties>
+                  <Layout>
+      <DimensionLayout dim="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneGrafoTxt" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+      <DimensionLayout dim="1">
+        <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+        <EmptySpace max="-2" attributes="0"/>
+        <Component id="jScrollPaneGrafoTxt" max="32767" attributes="0"/>
+        <EmptySpace max="-2" attributes="0"/>
+        </Group>
+        </Group>
+      </DimensionLayout>
+                  </Layout>
+                  <SubComponents>
+                    <Container class="javax.swing.JScrollPane" name="jScrollPaneGrafoTxt">
+                      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+                      <SubComponents>
+                        <Component class="javax.swing.JTextArea" name="txt_Grafo">
+      <Properties>
+        <Property name="editable" type="boolean" value="false"/>
+        <Property name="columns" type="int" value="20"/>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Monospaced" size="12" style="0"/>
+        </Property>
+        <Property name="rows" type="int" value="10"/>
+      </Properties>
+                        </Component>
+                      </SubComponents>
+                    </Container>
+                  </SubComponents>
+                </Container>
+              </SubComponents>
+            </Container>
+          </SubComponents>
+        </Container>
+      </SubComponents>
+    </Container>
+  </SubComponents>
+</Form>

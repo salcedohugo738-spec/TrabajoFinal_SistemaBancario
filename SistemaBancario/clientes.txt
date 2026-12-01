@@ -1,0 +1,10 @@
+AATO850202MDFXXX00|Ana|Alvarez Torres|3300000002|2@gmail.com|General|2026/11/30
+BRSC920404HDFWWW00|Carlos|Bravo Soto|3300000004|4@gmail.com|General|2026/11/30
+DICS940909MDFRRR00|Sofia|Diaz Cruz|3300000009|9@gmail.com|Adulto Mayor / Discapacidad|2026/11/30
+GAND930310HDFQQQ00|Diego|Garcia Nunez|33000000000|0@gmail.com|Adulto Mayor / Discapacidad|2026/11/30
+LODM870505MDFVVV00|Maria|Lopez Diaz|3300000005|5@gmail.com|Preferente|20206/11/30
+MEPL880303HDFYYY00|Luis|Mendoza Paz|3300000003|3@gmail.com|General|2026/11/30
+REML860707MDFTTT00|Lucia|Reyes Mora|3312345678|7@gmail.com|Preferente|2026/11/30
+SAGP910606HDFUUU00|Pedro|Sanchez Gil|3300000006|6@gmail.com|Preferente|2026/11/30
+TOVJ890808HDFSSS00|Jorge|Torres Vega|3300000008|8@gmail.com|Adulto Mayor / Discapacidad|2026/11/30
+ZARR900101HDFZZZ00|Zoe|Zapata Ruiz|300000001|1@gmail.com|General|2026/11/30

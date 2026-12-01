@@ -1,0 +1,10 @@
+AATO850202BBB|Ana|Alvarez Torres|3300000002|2@gmail.com|general|2000,00|oriente
+BRSC920404DDD|Carlos|Bravo soto|3300000004|4@gmail.com|general|2000,00|poniente
+DICS940909III|Sofia|Diaz Cruz|331234567899|9@gmail.com|general|2000,00|oriente
+GAND930310JJJ|Diego|Garcia Nunez|3300000000|0@gmail.com|general|2000,00|poniente
+LODM870505EEE|Maria|Lopez Diaz|33000000005|5@gmail.com|gerente|5000,00|oriente
+MEPL880303CCC|Luis|Mendoza Paz|3300000003|3@gmail.com|general|2000,00|poniente
+REML860707GGG|Lucia|Reyes Mora|3300000007|7@gmail.com|general|2000,00|oriente
+SAGP910606FFF|Pedro|Sanchez Gil|3300000006|6@gmail.com|gerente|5000,00|poniente
+TOVJ890808HHH|Jorge|Torres Vega|3300000008|8@gmail.com|general|2000,00|poniente
+ZARR900101AAA|Zoe|Zapata Ruiz|3300000001|1@gmail.com|general|2000,00|oriente
